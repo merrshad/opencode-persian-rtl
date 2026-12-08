@@ -1,0 +1,37 @@
+{
+  "name": "opencode-persian-rtl",
+  "version": "1.0.0",
+  "description": "Persian/RTL display fix for OpenCode Desktop: forces RTL message text, keeps code LTR, and cleans legacy NBSP padding.",
+  "license": "MIT",
+  "type": "module",
+  "author": "merrshad",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "rtl",
+    "persian",
+    "farsi",
+    "desktop"
+  ],
+  "exports": {
+    ".": "./index.ts",
+    "./gui-experimental": "./gui-experimental.cjs"
+  },
+  "files": [
+    "index.ts",
+    "gui-experimental.cjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/merrshad/opencode-persian-rtl.git"
+  },
+  "bugs": {
+    "url": "https://github.com/merrshad/opencode-persian-rtl/issues"
+  },
+  "homepage": "https://github.com/merrshad/opencode-persian-rtl#readme"
+}
