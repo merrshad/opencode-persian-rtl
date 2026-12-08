@@ -20,6 +20,8 @@ keeping code, commands and paths LTR.
 
 ## Install
 
+On Windows, `~/.config/opencode` is `%USERPROFILE%\.config\opencode`.
+
 ### From GitHub (recommended)
 
 Add the Git package to `~/.config/opencode/opencode.json`:
@@ -49,6 +51,12 @@ Local plugins in that directory are discovered automatically:
 ```sh
 git clone https://github.com/merrshad/opencode-persian-rtl.git \
   ~/.config/opencode/plugins/opencode-persian-rtl
+```
+
+On Windows PowerShell:
+
+```powershell
+git clone https://github.com/merrshad/opencode-persian-rtl.git "$env:USERPROFILE\.config\opencode\plugins\opencode-persian-rtl"
 ```
 
 Restart OpenCode Desktop after adding it.
